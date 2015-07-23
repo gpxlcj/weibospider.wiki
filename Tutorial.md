@@ -1,5 +1,5 @@
-**# Weibo Spider**
-## 写在前面
+# Weibo Spider
+### 写在前面
 这是WeiboSpider的wiki，初期内容可能还不完善，请见谅。
 整个项目目前只支持mongodb作为数据库。
 目前主要实现的功能：
