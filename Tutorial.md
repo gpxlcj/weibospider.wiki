@@ -8,8 +8,8 @@
 * 根据地理位置查询范围内微博
 
 使用到的库
-pymongo 3.0.3
-pyshp 1.2.1
-requests 2.5.3
-rsa 3.1.4
-openpyxl 2.2.0
+pymongo 3.0.3   
+pyshp 1.2.1  
+requests 2.5.3  
+rsa 3.1.4  
+openpyxl 2.2.0  
